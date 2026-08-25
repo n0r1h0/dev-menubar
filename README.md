@@ -7,9 +7,6 @@ Homebrew(本体 / formula / cask)と npm(本体 / グローバルパッケージ
 [homebrew-menubar](https://github.com/n0r1h0/homebrew-menubar) と
 [npm-menubar](https://github.com/n0r1h0/npm-menubar) を1つのアプリに統合したもの。
 
-外部の常駐ツール(SwiftBar等)には依存せず、SwiftUIの`MenuBarExtra`で作った単体の
-macOSアプリ(`DevMenuBar.app`)として動作する。
-
 ## ダウンロード
 
 ビルドせずに使いたい場合は、[Releases](https://github.com/n0r1h0/dev-menubar/releases)

@@ -7,9 +7,6 @@ global packages) updates behind a single icon, with one-click upgrades. This
 merges [homebrew-menubar](https://github.com/n0r1h0/homebrew-menubar) and
 [npm-menubar](https://github.com/n0r1h0/npm-menubar) into one app.
 
-It's a standalone macOS app built with SwiftUI's `MenuBarExtra`
-(`DevMenuBar.app`) — no external menu bar runner (e.g. SwiftBar) is required.
-
 ## Download
 
 If you'd rather not build it yourself, grab the latest
